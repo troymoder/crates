@@ -1,6 +1,6 @@
 [package]
 name = "tinc-cel"
-version = "0.2.3"
+version = "0.2.4"
 authors.workspace = true
 documentation = "https://docs.rs/tinc-cel"
 edition.workspace = true
