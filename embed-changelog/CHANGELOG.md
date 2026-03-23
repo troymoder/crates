@@ -9,4 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- fix rust formatting ([#20](https://github.com/troymoder/crates/pull/20))
+
+### Fixed
+
 - migrate doc_auto_cfg -> doc_cfg

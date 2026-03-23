@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- fix rust formatting ([#20](https://github.com/troymoder/crates/pull/20))
+
+### Fixed
+
 - migrate doc_auto_cfg -> doc_cfg
 
 ## [0.3.3](https://github.com/ScuffleCloud/scuffle/releases/tag/postcompile-v0.3.3) - 2025-08-06
